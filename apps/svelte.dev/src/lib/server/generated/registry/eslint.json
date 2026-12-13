@@ -7,10 +7,10 @@
     "eslintbot"
   ],
   "homepage": "https://eslint.org",
-  "version": "10.11.0",
-  "downloads": 115283861,
-  "github_stars": 27515,
-  "updated": "2026-09-18T20:15:36.485Z",
+  "version": "10.17.0",
+  "downloads": 224063013,
+  "github_stars": 27715,
+  "updated": "2026-12-11T19:40:36.107Z",
   "typescript": true,
   "runes": false,
   "last_rune_check_version": "9.35.0"
